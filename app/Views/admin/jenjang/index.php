@@ -3,8 +3,8 @@
 	<thead>
 		<tr class="bg-secondary text-center">
 			<th width="5%">No</th>
-			<th width="20%">Nama</th>
-			<th width="40%">Keterangan</th>
+			<th width="20%">Kode Jurusan</th>
+			<th width="40%">Nama Jurusan</th>
 			<th width="10%">Status Aktif</th>
 			<th width="10%">Urutan</th>
 			<th></th>

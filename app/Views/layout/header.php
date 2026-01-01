@@ -43,7 +43,7 @@ foreach($nav_menu as $nav_menu) {
  <div class="content-wrapper">
     <header class="wrapper bg-light">
       <div class="bg-haqi text-white fw-bold fs-14 mb-0">
-        <div class="container py-1 d-md-flex flex-md-row">
+        <div class="container py-1 d-flex flex-row">
           <div class="d-flex flex-row align-items-center">
             <div class="icon text-white fs-14 mt-1 me-2"> <i class="uil uil-check-circle"></i></div>
             <address class="mb-0"><?php echo word_limiter(strip_tags($site_setting->namaweb),5) ?></address>
@@ -108,7 +108,7 @@ foreach($nav_menu as $nav_menu) {
               <?php }else{ ?>
                 <div class="d-flex flex-row align-items-center me-6">
                   <p class="mb-0">
-                    <a href="mailto:<?php echo $site_setting->email ?>" class="text-white hover">
+                    <a href="mailto:<?php echo $site_setting->email ?>" class="text-white hover">&nbsp;
                       <i class="fa fa-envelope"></i> <?php echo $site_setting->email ?>
                     </a>
                   </p>
@@ -129,7 +129,7 @@ foreach($nav_menu as $nav_menu) {
               <h3 class="text-white fs-30 mb-0"><?php echo $this->website->namaweb() ?></h3>
               <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
             </div>
-            <div class="offcanvas-body ms-lg-auto d-flex flex-column h-100">
+            <div class="offcanvas-body ms-lg-auto ps-17 d-flex flex-column h-100">
               <ul class="navbar-nav">
                 
                 <?php if($site_setting->menu_home=='Publish') { ?>
@@ -143,7 +143,7 @@ foreach($nav_menu as $nav_menu) {
                     <?php foreach($nav_berita as $nav_berita) { ?>
                     <li class="nav-item"><a class="dropdown-item text-white" href="<?php echo base_url('berita/kategori/'.$nav_berita->slug_kategori) ?>"><?php echo $nav_berita->nama_kategori ?></a></li>
                     <?php } ?>
-                    <li class="nav-item"><a class="dropdown-item text-warning" href="<?php echo base_url('berita') ?>">Indeks Berita</a></li>
+                    <li class="nav-item"><a class="dropdown-item text-warning" href="<?php echo base_url('berita') ?>">Semua Berita</a></li>
                    
                   </ul>
                 </li>
@@ -159,7 +159,7 @@ foreach($nav_menu as $nav_menu) {
                             <?php foreach($nav_profil as $nav_profil) { ?>
                             <li><a class="dropdown-item" href="<?php echo base_url('berita/profil/'.$nav_profil->slug_berita) ?>"><?php echo $nav_profil->judul_berita ?></a></li>
                           <?php } ?>
-                            <li><a class="dropdown-item" href="<?php echo base_url('staff') ?>">Team &amp; Staff <?php echo $this->website->namaweb() ?></a></li>
+                            <li><a class="dropdown-item" href="<?php echo base_url('staff') ?>">Struktur Organisai Guru &amp; Staff <?php echo $this->website->namaweb() ?></a></li>
                           </ul>
                           <h6 class="dropdown-header mt-lg-6 text-warning">Layanan &amp; Produk</h6>
                           <ul class="list-unstyled">
@@ -217,6 +217,18 @@ foreach($nav_menu as $nav_menu) {
                   </ul>
                   <!--/.dropdown-menu -->
                 </li>
+                              <?php }  if($site_setting->letak_menu=='Jenjang') { echo $menu_tambahan; }  if($site_setting->menu_jenjang=='Publish') { ?>
+                <li class="nav-item dropdown">
+                  <a class="nav-link text-uppercase dropdown-toggle" href="#" data-bs-toggle="dropdown">Jurusan</a>
+                  <ul class="dropdown-menu bg-dark">
+                    
+                    <?php foreach($nav_jenjang_pendidikan as $nav_jenjang_pendidikan) { ?>
+                    <li><a class="dropdown-item text-white" href="<?php echo base_url('jenjang_pendidikan/read/'.$nav_jenjang_pendidikan->slug_jenjang_pendidikan) ?>"><?php echo $nav_jenjang_pendidikan->judul_jenjang_pendidikan ?></a></li>
+                    <?php } ?>
+                    <li><a class="dropdown-item text-warning"  href="<?php echo base_url('jenjang_pendidikan') ?>">Semua Jurusan</a></li>
+                   
+                  </ul>
+                </li>
                 <?php }  if($site_setting->letak_menu=='Profil') { echo $menu_tambahan; } if($site_setting->menu_prestasi=='Publish') { ?>
 
                   <li class="nav-item dropdown">
@@ -249,18 +261,6 @@ foreach($nav_menu as $nav_menu) {
                     <li><a class="dropdown-item text-white" href="<?php echo base_url('download/kategori/'.$nav_download->slug_kategori_download) ?>"><?php echo $nav_download->nama_kategori_download ?></a></li>
                     <?php } ?>
                     <li><a class="dropdown-item text-warning"  href="<?php echo base_url('download') ?>">Semua Unduhan</a></li>
-                   
-                  </ul>
-                </li>
-              <?php }  if($site_setting->letak_menu=='Jenjang') { echo $menu_tambahan; }  if($site_setting->menu_jenjang=='Publish') { ?>
-                <li class="nav-item dropdown">
-                  <a class="nav-link text-uppercase dropdown-toggle" href="#" data-bs-toggle="dropdown">Jenjang</a>
-                  <ul class="dropdown-menu bg-dark">
-                    
-                    <?php foreach($nav_jenjang_pendidikan as $nav_jenjang_pendidikan) { ?>
-                    <li><a class="dropdown-item text-white" href="<?php echo base_url('jenjang_pendidikan/read/'.$nav_jenjang_pendidikan->slug_jenjang_pendidikan) ?>"><?php echo $nav_jenjang_pendidikan->judul_jenjang_pendidikan ?></a></li>
-                    <?php } ?>
-                    <li><a class="dropdown-item text-warning"  href="<?php echo base_url('jenjang_pendidikan') ?>">Semua Jenjang</a></li>
                    
                   </ul>
                 </li>

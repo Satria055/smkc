@@ -70,13 +70,13 @@ Footer Area
         <div class="col-md-4 col-lg-4">
           <div class="widget">
             <img class="mb-4 img-fluid" src="<?php echo $this->website->logo() ?>" srcset="<?php echo $this->website->logo() ?> 2x" alt="<?php echo $this->website->namaweb() ?>" />
-            <p class="mb-4">© <?php echo date('Y') ?> <?php echo $this->website->namaweb() ?>. <br class="d-none d-lg-block" />All rights reserved.</p>
+            <p class="mb-4">© <?php echo date('Y') ?> <?php echo $this->website->namaweb() ?>. <br class="d-none d-lg-block" />Informatics Cordova.</p>
             <nav class="nav social ">
               <a href="<?php echo $site_setting->twitter ?>"><i class="uil uil-twitter"></i></a>
-              <a href="<?php echo $site_setting->twitter ?>"><i class="uil uil-facebook-f"></i></a>
-              <a href="#"><i class="uil uil-tiktok"></i></a>
-              <a href="<?php echo $site_setting->twitter ?>"><i class="uil uil-instagram"></i></a>
-              <a href="<?php echo $site_setting->twitter ?>"><i class="uil uil-youtube"></i></a>
+              <a href="<?php echo $site_setting->facebook ?>"><i class="uil uil-facebook-f"></i></a>
+              <a href="https://www.tiktok.com/@smkcordova"><i class="fab fa-tiktok"></i></a>
+              <a href="<?php echo $site_setting->instagram ?>"><i class="uil uil-instagram"></i></a>
+              <a href="<?php echo $site_setting->youtube ?>"><i class="uil uil-youtube"></i></a>
             </nav>
             <!-- /.social -->
           </div>

@@ -97,7 +97,7 @@
 							</td>
 						</tr>
 						<tr>
-							<td>Jenjang Pendidikan</td>
+							<td>Jurusan</td>
 							<td class="text-center" width="25%">
 		                        <div class="custom-control custom-radio">
 		                          <input class="custom-control-input" type="radio" id="menu_galeri1x" name="menu_jenjang" value="Publish" <?php if($konfigurasi->menu_jenjang=='Publish') { echo 'checked'; } ?>>

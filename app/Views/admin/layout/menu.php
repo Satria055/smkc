@@ -190,7 +190,7 @@
             </ul>
           </li>
 
-          <!-- event -->
+          <!-- event 
           <li class="nav-item <?php if($uri->getSegment(2)=="agenda" || $uri->getSegment(2)=="kategori_agenda"){echo 'menu-open';}?>">
             <a href="#" class="nav-link <?php if($uri->getSegment(2)=="agenda" || $uri->getSegment(2)=="kategori_agenda"){echo 'active';}?>">
               <i class="nav-icon fas fa-calendar-check"></i>
@@ -217,6 +217,7 @@
               </li>
             </ul>
           </li>
+-->
 
           <!-- video -->
           <li class="nav-item">
@@ -315,19 +316,19 @@
           <li class="nav-item <?php if($uri->getSegment(2)=="jenjang_pendidikan" || $uri->getSegment(2)=="kategori"){echo 'menu-open';}?>">
             <a href="#" class="nav-link <?php if($uri->getSegment(2)=="jenjang_pendidikan" || $uri->getSegment(2)=="kategori"){echo 'active';}?>">
               <i class="nav-icon fas fa-chair"></i>
-              <p>Jenjang Pendidikan <i class="right fas fa-angle-left"></i></p>
+              <p>Jurusan <i class="right fas fa-angle-left"></i></p>
             </a>
             <ul class="nav nav-treeview">
               <li class="nav-item">
                 <a href="<?php echo base_url('admin/jenjang_pendidikan') ?>" class="nav-link" >
                   <i class="fa fa-arrow-right nav-icon"></i>
-                  <p>Data Jenjang Pendidikan</p>
+                  <p>Data Jurusan</p>
                 </a>
               </li>
               <li class="nav-item">
                 <a href="<?php echo base_url('admin/jenjang_pendidikan/tambah') ?>" class="nav-link">
                   <i class="fa fa-arrow-right nav-icon"></i>
-                  <p>Tambah Jenjang Pendidikan</p>
+                  <p>Tambah Jurusan</p>
                 </a>
               </li>
     
@@ -371,7 +372,7 @@
             </ul>
           </li>
  -->
-          <!-- CLIENT -->
+          <!-- CLIENT 
           <li class="nav-item <?php if($uri->getSegment(2)=="client" || $uri->getSegment(2)=="kategori_client"){echo 'menu-open';}?>">
             <a href="#" class="nav-link <?php if($uri->getSegment(2)=="client" || $uri->getSegment(2)=="kategori_client"){echo 'active';}?>">
               <i class="nav-icon fas fa-user-check"></i>
@@ -398,7 +399,7 @@
               </li>
             </ul>
           </li>
-
+-->
           
          
           <!-- Guru -->
@@ -445,7 +446,7 @@
               <li class="nav-item">
                 <a href="<?php echo base_url('admin/jenjang') ?>" class="nav-link">
                   <i class="fa fa-arrow-right nav-icon"></i>
-                  <p>Jenjang Pendidikan</p>
+                  <p>Jurusan Pendidikan</p>
                 </a>
               </li>
               <li class="nav-item">

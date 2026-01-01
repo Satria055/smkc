@@ -11,21 +11,21 @@ echo csrf_field();
 ?>
 
 <div class="form-group row">
-	<label class="col-md-2">Nama Jenjang Pendidikan <span class="text-danger">*</span></label>
+	<label class="col-md-2">Nama Jurusan <span class="text-danger">*</span></label>
 	<div class="col-md-10">
 		<input type="text" name="judul_jenjang_pendidikan" class="form-control" value="<?php echo set_value('judul_jenjang_pendidikan') ?>" required>
 	</div>
 </div>
 
 <div class="form-group row">
-	<label class="col-md-2">Upload Gambar Jenjang Pendidikan</label>
+	<label class="col-md-2">Upload Gambar Jurusan</label>
 	<div class="col-md-10">
 		<input type="file" name="gambar" class="form-control" value="<?php echo set_value('gambar') ?>">
 	</div>
 </div>
 
 <div class="form-group row">
-	<label class="col-md-2">Jenjang Pendidikan, Jenis &amp; Status <span class="text-danger">*</span></label>
+	<label class="col-md-2">Kode Jurusan, Jenis &amp; Status <span class="text-danger">*</span></label>
 	<div class="col-md-3">
 		<select name="id_jenjang" class="form-control">
 			<?php foreach($jenjang as $jenjang) { ?>
@@ -34,11 +34,11 @@ echo csrf_field();
 			</option>
 			<?php } ?>
 		</select>
-		<small class="text-secondary">Jenjang Pendidikan</small>
+		<small class="text-secondary">Jurusan</small>
 	</div>
 	<div class="col-md-2">
 		<select name="jenis_jenjang_pendidikan" class="form-control">
-			<option value="Jenjang">Jenjang Pendidikan</option>
+			<option value="Jenjang">Jurusan</option>
 			<option value="Yayasan">Informasi Yayasan</option>
 		</select>
 		<small class="text-secondary">Jenis konten</small>
@@ -80,7 +80,7 @@ echo csrf_field();
 </div>
 
 <div class="form-group row">
-	<label class="col-md-2">Isi Jenjang Pendidikan <span class="text-danger">*</span></label>
+	<label class="col-md-2">Isi Jurusan <span class="text-danger">*</span></label>
 	<div class="col-md-10">
 		<button type="button" class="btn btn-secondary btn-sm mb-1" data-toggle="modal" data-target="#modal-media">
 			<i class="fa fa-plus-circle"></i> Upload &amp; Kelola Media/File
@@ -96,7 +96,7 @@ echo csrf_field();
 </div>
 
 <div class="form-group row">
-	<label class="col-md-2">Keyword Jenjang Pendidikan (untuk SEO Google)</label>
+	<label class="col-md-2">Keyword Jurusan (untuk SEO Google)</label>
 	<div class="col-md-10">
 		<textarea name="keywords" class="form-control"><?php echo set_value('keywords') ?></textarea>
 	</div>

@@ -31,7 +31,7 @@ class Jenjang_pendidikan extends BaseController
 	        $jenjang_pendidikan 		= $m_jenjang_pendidikan->paginasi_admin_cari($keywords,$perPage, $page);
 		}else{
 			$total 			= $m_jenjang_pendidikan->total();
-			$title 			= 'Jenjang Pendidikan ('.$total.')';
+			$title 			= 'Data Jurusan ('.$total.')';
 	        $page    		= (int) ($this->request->getGet('page') ?? 1);
 	        $perPage 		= $this->website->paginasi();
 	        $total   		= $total;
@@ -211,7 +211,7 @@ class Jenjang_pendidikan extends BaseController
 	    }
 
 
-		$data = [	'title'			=> 'Tambah Jenjang_pendidikan',
+		$data = [	'title'			=> 'Tambah Jurusan',
 					'jenjang'		=> $jenjang,
 					'content'		=> 'admin/jenjang_pendidikan/tambah'
 				];
@@ -285,7 +285,7 @@ class Jenjang_pendidikan extends BaseController
 	        }
 	    }
 
-		$data = [	'title'			=> 'Edit Jenjang_pendidikan: '.$jenjang_pendidikan->judul_jenjang_pendidikan,
+		$data = [	'title'			=> 'Edit : '.$jenjang_pendidikan->judul_jenjang_pendidikan,
 					'jenjang'		=> $jenjang,
 					'jenjang_pendidikan'		=> $jenjang_pendidikan,
 					'content'		=> 'admin/jenjang_pendidikan/edit'

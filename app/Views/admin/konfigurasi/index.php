@@ -180,7 +180,7 @@ echo csrf_field();
 		<small class="text-secondary">Alamat link akun</small>
 	</div>
 </div>
-
+<!--
 <hr>
 <h4>Informasi Pendaftaran Online</h4>
 <hr>
@@ -217,6 +217,7 @@ echo csrf_field();
 		<textarea name="keterangan_pendaftaran" class="form-control konten" rows="5"><?php echo $konfigurasi->keterangan_pendaftaran ?></textarea>
 	</div>
 </div>
+-->
 
 <div class="form-group row">
 	<label class="col-3"></label>

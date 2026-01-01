@@ -47,8 +47,8 @@
         </button>
 			</th>
 			<th width="8%">Gambar</th>
-			<th width="40%">Nama Jenjang</th>
-			<th width="25%">Jenjang Pendidikan - Jenis - Penulis</th>
+			<th width="40%">Nama Jurusan</th>
+			<th width="25%">Kode Jurusan - Jenis - Penulis</th>
 			<th width="10%">Status</th>
 			<th></th>
 		</tr>

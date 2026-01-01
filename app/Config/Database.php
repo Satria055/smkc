@@ -27,9 +27,9 @@ class Database extends Config
     public array $default = [
         'DSN'          => '',
         'hostname'     => 'localhost',
-        'username'     => 'root',
-        'password'     => 'root',
-        'database'     => 'javawebmedia_sekolah',
+        'username'     => 'smkcordo_scova',
+        'password'     => 'scova2025',
+        'database'     => 'smkcordo_scova',
         'DBDriver'     => 'MySQLi',
         'DBPrefix'     => '',
         'pConnect'     => false,

@@ -11,9 +11,9 @@ echo csrf_field();
 ?>
 
 <div class="form-group row">
-	<label class="col-3">Nama Jenjang Pendidikan</label>
+	<label class="col-3">Kode Jurusan Pendidikan</label>
 	<div class="col-7">
-		<input type="text" name="nama_jenjang" class="form-control" placeholder="Nama jenjang" value="<?php echo $jenjang->nama_jenjang ?>" required>
+		<input type="text" name="nama_jenjang" class="form-control" placeholder="Kode Jurusan" value="<?php echo $jenjang->nama_jenjang ?>" required>
 	</div>
 
 	<div class="col-2">
@@ -25,9 +25,9 @@ echo csrf_field();
 </div>
 
 <div class="form-group row">
-	<label class="col-3">Keterangan Lengkap</label>
+	<label class="col-3">Nama Jurusan</label>
 	<div class="col-9">
-		<input type="text" name="keterangan" class="form-control" placeholder="Keterangan Lengkap" value="<?php echo $jenjang->keterangan ?>" required>
+		<input type="text" name="keterangan" class="form-control" placeholder="Nama Jurusan" value="<?php echo $jenjang->keterangan ?>" required>
 	</div>
 </div>
 

@@ -1,9 +1,10 @@
 <div class="callout callout-info bg-light">
-	Hai <strong><em class="text-success"><?php echo Session()->get('nama') ?></em></strong>, Selamat datang di <strong><?php echo $this->website->namasekolah() ?>. Semoga Anda senang.</strong>
+	Hai <strong><em class="text-success"><?php echo Session()->get('nama') ?></em></strong>, Selamat datang di <strong><?php echo $this->website->namasekolah() ?>. Semoga Anda sehat selalu.</strong>
 </div>
 
 <!-- Info boxes -->
 <div class="row">
+	<!--
 	<div class="col-12 col-sm-6 col-md-3">
 		<div class="info-box">
 			<span class="info-box-icon bg-secondary elevation-1"><i class="fas fa-question"></i></span>
@@ -16,11 +17,13 @@
 					</a>
 				</span>
 			</div>
+	-->
 			<!-- /.info-box-content -->
-		</div>
+		<!--</div>-->
 		<!-- /.info-box -->
-	</div>
+	<!--</div>-->
 	<!-- col -->
+	 <!--
 	<div class="col-12 col-sm-6 col-md-3">
 		<div class="info-box">
 			<span class="info-box-icon bg-info elevation-1"><i class="fas fa-calendar-check"></i></span>
@@ -33,10 +36,10 @@
 					</a>
 				</span>
 			</div>
-			<!-- /.info-box-content -->
-		</div>
+			 /.info-box-content -->
+		<!--</div>-->
 		<!-- /.info-box -->
-	</div>
+	<!--</div>-->
 	<!-- /.col -->
 	<div class="col-12 col-sm-6 col-md-3">
 		<div class="info-box mb-3">
